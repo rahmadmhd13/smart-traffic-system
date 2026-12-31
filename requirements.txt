@@ -1,0 +1,7 @@
+ultralytics==8.4.254
+streamlit
+pandas
+pillow
+numpy
+opencv-python-headless
+transformers
