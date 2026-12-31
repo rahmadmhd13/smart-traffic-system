@@ -147,7 +147,7 @@ if file:
 
     with st.spinner("Mendeteksi..."):
         general = boxes(general_model, img, 0.3, 1280)
-        helmets = boxes(helm_model, img, conf_helm, 1280)
+        helmets = boxes(helm_model, img, conf_helm, 1280) if helm_model is not None else []
         motors = [b for n, b in general if n == "motorcycle"]
         persons = find_persons(pose_model, img)
         used_helmets = [(n, b) for n, b in helmets if n in helm_yes + helm_no]
